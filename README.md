@@ -1,5 +1,9 @@
 # Document AI — schede di riparazione compilate a mano
 
+> **Caso di studio.** Qui c'è la ricerca: dati sintetici, confronto fra modelli, fine-tuning e risultati misurati.
+> La versione **prodotto**, configurabile per qualsiasi modulo con un file YAML, con app di revisione e API FastAPI, è in
+> [document-ai](https://github.com/massimiliano-cantore/document-ai).
+
 Estrazione automatica dei dati da schede di riparazione **scansionate e compilate a mano** (fronte e retro),
 con un modello vision-language **gratuito e locale** (Qwen2.5-VL-7B su GPU Kaggle T4) e un'accuratezza
 **misurata campo per campo**.
